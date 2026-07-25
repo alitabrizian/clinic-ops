@@ -1,0 +1,7 @@
+﻿services:
+  clinicsystem:
+    image: clinicsystem
+    build:
+      context: .
+      dockerfile: src/ClinicOps/Dockerfile
+
